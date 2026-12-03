@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "cdc",
+  "php"
+ ],
+ "key": {
+  "c": "powah:capacitor_basic_tiny",
+  "p": "powah:dielectric_paste",
+  "d": "powah:dielectric_casing",
+  "h": "minecraft:hopper"
+ },
+ "result": {
+  "id": "powah:energy_hopper_starter"
+ },
+ "category": "misc"
+}

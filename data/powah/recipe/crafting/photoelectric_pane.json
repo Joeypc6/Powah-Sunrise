@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "dld",
+  "lpl",
+  "dld"
+ ],
+ "key": {
+  "p": "#c:glass_panes",
+  "l": "minecraft:lapis_lazuli",
+  "d": "powah:dielectric_paste"
+ },
+ "result": {
+  "id": "powah:photoelectric_pane"
+ },
+ "category": "misc"
+}

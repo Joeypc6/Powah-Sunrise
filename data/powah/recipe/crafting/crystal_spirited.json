@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "powah:spirited_crystal_block"
+ ],
+ "result": {
+  "id": "powah:crystal_spirited",
+  "count": 9
+ },
+ "category": "misc"
+}

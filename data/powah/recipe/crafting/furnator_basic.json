@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "iii",
+  "cdc",
+  "ifi"
+ ],
+ "key": {
+  "c": "powah:capacitor_basic",
+  "i": "minecraft:iron_ingot",
+  "f": "powah:furnator_starter",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:furnator_basic"
+ },
+ "category": "misc"
+}

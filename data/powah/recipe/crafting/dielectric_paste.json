@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "#minecraft:coals",
+  "#minecraft:coals",
+  "#minecraft:coals",
+  "minecraft:clay_ball",
+  "minecraft:clay_ball",
+  "minecraft:lava_bucket"
+ ],
+ "result": {
+  "id": "powah:dielectric_paste",
+  "count": 24
+ },
+ "category": "misc"
+}

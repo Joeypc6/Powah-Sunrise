@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "cdc",
+  "bbb"
+ ],
+ "key": {
+  "c": "powah:capacitor_niotic",
+  "b": "powah:crystal_niotic",
+  "p": "powah:solar_panel_blazing",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:solar_panel_niotic"
+ },
+ "category": "misc"
+}

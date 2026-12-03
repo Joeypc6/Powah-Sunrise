@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "#minecraft:coals",
+  "#minecraft:coals",
+  "minecraft:clay_ball",
+  "minecraft:blaze_powder"
+ ],
+ "result": {
+  "id": "powah:dielectric_paste",
+  "count": 16
+ },
+ "category": "misc"
+}

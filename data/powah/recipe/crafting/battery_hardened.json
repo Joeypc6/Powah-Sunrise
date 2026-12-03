@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oko",
+  "iri",
+  "oco"
+ ],
+ "key": {
+  "r": "minecraft:redstone_block",
+  "c": "powah:battery_basic",
+  "i": "powah:capacitor_hardened",
+  "o": "powah:dielectric_paste",
+  "k": "powah:steel_energized"
+ },
+ "result": {
+  "id": "powah:battery_hardened"
+ },
+ "category": "misc"
+}

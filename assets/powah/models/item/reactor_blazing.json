@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "all": "powah:block/tile/reactor_block_blazing",
+  "particle": "powah:block/tile/reactor_block_blazing"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    },
+    "up": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    },
+    "north": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    },
+    "south": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    },
+    "west": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    },
+    "east": {
+     "uv": [
+      4,
+      8,
+      8,
+      16
+     ],
+     "texture": "#all"
+    }
+   }
+  }
+ ]
+}

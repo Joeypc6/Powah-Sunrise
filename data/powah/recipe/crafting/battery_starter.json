@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oio",
+  "ici",
+  "oio"
+ ],
+ "key": {
+  "c": "minecraft:redstone_block",
+  "i": "powah:capacitor_basic",
+  "o": "powah:dielectric_paste"
+ },
+ "result": {
+  "id": "powah:battery_starter"
+ },
+ "category": "misc"
+}

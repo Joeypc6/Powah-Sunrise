@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "powah:blazing_crystal_block"
+ ],
+ "result": {
+  "id": "powah:crystal_blazing",
+  "count": 9
+ },
+ "category": "misc"
+}

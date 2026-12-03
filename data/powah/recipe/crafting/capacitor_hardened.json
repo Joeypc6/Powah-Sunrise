@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "pbp",
+  "bcb",
+  "pbp"
+ ],
+ "key": {
+  "p": "powah:dielectric_paste",
+  "c": "powah:capacitor_basic_large",
+  "b": "powah:steel_energized"
+ },
+ "result": {
+  "id": "powah:capacitor_hardened",
+  "count": 2
+ },
+ "category": "misc"
+}

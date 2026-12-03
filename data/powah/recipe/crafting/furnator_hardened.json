@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ggg",
+  "cdc",
+  "gfg"
+ ],
+ "key": {
+  "c": "powah:capacitor_hardened",
+  "g": "powah:steel_energized",
+  "f": "powah:furnator_basic",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:furnator_hardened"
+ },
+ "category": "misc"
+}

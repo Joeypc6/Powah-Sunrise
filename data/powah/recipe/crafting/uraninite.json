@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "powah:uraninite_block"
+ ],
+ "result": {
+  "id": "powah:uraninite",
+  "count": 9
+ },
+ "category": "misc"
+}

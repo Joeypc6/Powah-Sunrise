@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "br",
+  "rf"
+ ],
+ "key": {
+  "b": "powah:blank_card",
+  "r": "minecraft:redstone",
+  "f": "minecraft:rotten_flesh"
+ },
+ "result": {
+  "id": "powah:binding_card"
+ },
+ "category": "misc"
+}

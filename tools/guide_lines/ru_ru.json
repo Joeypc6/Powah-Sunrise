@@ -1,0 +1,16 @@
+{
+ "You can add capacity to a selected channel by shift-clicking an Energy Cell or Battery to the Ender Cell GUI.": "Ёмкость выбранного канала можно увеличить, переместив энергоячейку или аккумулятор с Shift в интерфейс эндер-ячейки.",
+ "Powah": "Powah",
+ "Generate, store and move Forge Energy (FE).": "Производите, храните и передавайте энергию Forge (FE).",
+ "[With AE2](with_ae2.md)": "[С AE2](with_ae2.md)",
+ "[With Hostile Neural Networks](with_hostilenetworks.md)": "[С Hostile Neural Networks](with_hostilenetworks.md)",
+ "[With Iron Furnaces](with_ironfurnaces.md)": "[С Iron Furnaces](with_ironfurnaces.md)",
+ "With AE2": "С AE2",
+ "Cables and cells feed an AE2 **Energy Acceptor**, which turns FE into the network's AE.": "Кабели и ячейки питают **Energy Acceptor** из AE2, который превращает FE в AE сети.",
+ "With Hostile Neural Networks": "С Hostile Neural Networks",
+ "A cell or cable on a **Simulation Chamber** or **Loot Fabricator** powers it.": "Ячейка или кабель рядом с **Simulation Chamber** или **Loot Fabricator** питает их.",
+ "With Iron Furnaces": "С Iron Furnaces",
+ "A furnace with a **Factory** augment runs on power: a cell beside it fills it.": "Печь с улучшением **Factory** работает на энергии: ячейка рядом заполняет её.",
+ "Items": "Предметы",
+ "[Items](items.md)": "[Предметы](items.md)"
+}

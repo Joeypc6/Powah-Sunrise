@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "igi",
+  "cdc",
+  "ptp"
+ ],
+ "key": {
+  "c": "powah:capacitor_spirited",
+  "i": "powah:dielectric_paste",
+  "g": "powah:crystal_spirited",
+  "p": "powah:thermoelectric_plate",
+  "d": "powah:dielectric_casing",
+  "t": "powah:thermo_generator_niotic"
+ },
+ "result": {
+  "id": "powah:thermo_generator_spirited"
+ },
+ "category": "misc"
+}

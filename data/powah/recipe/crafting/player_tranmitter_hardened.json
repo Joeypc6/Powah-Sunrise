@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p ",
+  "ici",
+  " r "
+ ],
+ "key": {
+  "p": "powah:player_transmitter_basic",
+  "i": "powah:capacitor_hardened",
+  "c": "powah:dielectric_casing",
+  "r": "powah:dielectric_rod"
+ },
+ "result": {
+  "id": "powah:player_transmitter_hardened"
+ },
+ "category": "misc"
+}

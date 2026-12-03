@@ -1,0 +1,13 @@
+{
+ "type": "powah:energizing",
+ "ingredients": [
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder"
+ ],
+ "energy": 120000,
+ "result": {
+  "id": "powah:crystal_blazing"
+ }
+}

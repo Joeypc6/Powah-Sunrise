@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ddd",
+  "tct",
+  "ddd"
+ ],
+ "key": {
+  "d": "powah:dielectric_rod_horizontal",
+  "c": "powah:capacitor_niotic",
+  "t": "powah:energy_cable_blazing"
+ },
+ "result": {
+  "id": "powah:energy_cable_niotic",
+  "count": 6
+ },
+ "category": "misc"
+}

@@ -1,0 +1,23 @@
+id = "powah"
+name = "Powah"
+version = "2.3.17"
+description = "Generate, store and move energy: generators, cells, cables, ender networks, energizing and the reactor. A port of Powah (owmii, LGPL-3.0) and the parts of Lollipop it uses to Sunrise's mod API."
+authors = ["Sunrise port: Joeypc6", "owmii"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+license = "LGPL-3.0-only"
+credits = "Sunrise port by Joeypc6, based on Powah and Lollipop by owmii."
+# Lollipop's GUI textures, lang and empty model ship under its own namespace.
+namespaces = ["lollipop"]
+
+[native]
+game = "26.3"
+# Pinned to Sunrise Dev 2026-12-02 (814d486).
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+
+[dependencies]
+# The W guide and /powah commands menu (GuideME), and Powah's recipe categories (JEI, also from the server's config).
+guideme = { version = "^0.1", optional = true }
+jei = { version = "^26.3", optional = true }

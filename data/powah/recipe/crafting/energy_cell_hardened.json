@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ghg",
+  "cdc",
+  "ghg"
+ ],
+ "key": {
+  "h": "powah:capacitor_hardened",
+  "c": "powah:energy_cell_basic",
+  "g": "powah:steel_energized",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energy_cell_hardened"
+ },
+ "category": "misc"
+}

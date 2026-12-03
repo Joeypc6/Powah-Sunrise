@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " q ",
+  "bcb",
+  " h "
+ ],
+ "key": {
+  "q": "#c:storage_blocks/quartz",
+  "h": "powah:energizing_rod_hardened",
+  "b": "powah:capacitor_blazing",
+  "c": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energizing_rod_blazing"
+ },
+ "category": "misc"
+}

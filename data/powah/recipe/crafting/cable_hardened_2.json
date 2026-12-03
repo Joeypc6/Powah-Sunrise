@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ddd",
+  "kck",
+  "ddd"
+ ],
+ "key": {
+  "d": "powah:dielectric_rod_horizontal",
+  "c": "powah:capacitor_hardened",
+  "k": "powah:steel_energized"
+ },
+ "result": {
+  "id": "powah:energy_cable_hardened",
+  "count": 12
+ },
+ "category": "misc"
+}

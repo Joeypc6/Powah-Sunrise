@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p ",
+  "ici",
+  " r "
+ ],
+ "key": {
+  "p": "powah:player_aerial_pearl",
+  "i": "powah:capacitor_basic_tiny",
+  "c": "powah:dielectric_casing",
+  "r": "powah:dielectric_rod"
+ },
+ "result": {
+  "id": "powah:player_transmitter_starter"
+ },
+ "category": "misc"
+}

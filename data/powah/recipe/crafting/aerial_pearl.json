@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "pbp",
+  "beb",
+  "pbp"
+ ],
+ "key": {
+  "p": "powah:dielectric_paste",
+  "e": "minecraft:ender_pearl",
+  "b": "minecraft:iron_bars"
+ },
+ "result": {
+  "id": "powah:aerial_pearl"
+ },
+ "category": "misc"
+}

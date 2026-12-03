@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": "powah:uraninite_ore",
+ "result": {
+  "id": "powah:uraninite",
+  "count": 2
+ },
+ "experience": 0.35,
+ "cookingtime": 150
+}

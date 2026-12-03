@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " ip",
+  "iri",
+  "pi "
+ ],
+ "key": {
+  "p": "powah:dielectric_paste",
+  "i": "minecraft:iron_ingot",
+  "r": "minecraft:redstone_block"
+ },
+ "result": {
+  "id": "powah:capacitor_basic",
+  "count": 4
+ },
+ "category": "misc"
+}

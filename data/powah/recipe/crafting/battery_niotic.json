@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oko",
+  "iri",
+  "oco"
+ ],
+ "key": {
+  "r": "minecraft:redstone_block",
+  "c": "powah:battery_blazing",
+  "i": "powah:capacitor_niotic",
+  "o": "powah:dielectric_paste",
+  "k": "powah:crystal_niotic"
+ },
+ "result": {
+  "id": "powah:battery_niotic"
+ },
+ "category": "misc"
+}

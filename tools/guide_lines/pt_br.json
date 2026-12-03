@@ -1,0 +1,16 @@
+{
+ "You can add capacity to a selected channel by shift-clicking an Energy Cell or Battery to the Ender Cell GUI.": "Você pode adicionar capacidade ao canal selecionado clicando com Shift numa Célula de Energia ou Bateria para a interface da Célula do Ender.",
+ "Powah": "Powah",
+ "Generate, store and move Forge Energy (FE).": "Gere, armazene e transporte Forge Energy (FE).",
+ "[With AE2](with_ae2.md)": "[Com AE2](with_ae2.md)",
+ "[With Hostile Neural Networks](with_hostilenetworks.md)": "[Com Hostile Neural Networks](with_hostilenetworks.md)",
+ "[With Iron Furnaces](with_ironfurnaces.md)": "[Com Iron Furnaces](with_ironfurnaces.md)",
+ "With AE2": "Com AE2",
+ "Cables and cells feed an AE2 **Energy Acceptor**, which turns FE into the network's AE.": "Cabos e células alimentam um **Energy Acceptor** do AE2, que converte FE em AE para a rede.",
+ "With Hostile Neural Networks": "Com Hostile Neural Networks",
+ "A cell or cable on a **Simulation Chamber** or **Loot Fabricator** powers it.": "Uma célula ou cabo junto a uma **Simulation Chamber** ou um **Loot Fabricator** o alimenta.",
+ "With Iron Furnaces": "Com Iron Furnaces",
+ "A furnace with a **Factory** augment runs on power: a cell beside it fills it.": "Uma fornalha com o aprimoramento **Factory** funciona com energia: uma célula ao lado a abastece.",
+ "Items": "Itens",
+ "[Items](items.md)": "[Itens](items.md)"
+}

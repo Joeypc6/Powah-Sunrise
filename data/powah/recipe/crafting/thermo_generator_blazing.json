@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "igi",
+  "cdc",
+  "ptp"
+ ],
+ "key": {
+  "c": "powah:capacitor_blazing",
+  "i": "powah:dielectric_paste",
+  "g": "powah:crystal_blazing",
+  "p": "powah:thermoelectric_plate",
+  "d": "powah:dielectric_casing",
+  "t": "powah:thermo_generator_hardened"
+ },
+ "result": {
+  "id": "powah:thermo_generator_blazing"
+ },
+ "category": "misc"
+}

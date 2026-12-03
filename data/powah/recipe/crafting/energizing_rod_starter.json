@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " q ",
+  "bcb",
+  " h "
+ ],
+ "key": {
+  "q": "#c:gems/quartz",
+  "h": "powah:dielectric_rod",
+  "b": "powah:capacitor_basic_tiny",
+  "c": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energizing_rod_starter"
+ },
+ "category": "misc"
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "bnb",
+  "cdc",
+  "bnb"
+ ],
+ "key": {
+  "c": "powah:energy_cell_niotic",
+  "n": "powah:capacitor_spirited",
+  "b": "powah:crystal_spirited",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energy_cell_spirited"
+ },
+ "category": "misc"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "core=false": {
+      "model": "powah:block/reactor_hardened"
+    },
+    "core=true": {
+      "model": "powah:block/reactor_hardened"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "#c:ices/ice",
+  "#c:ices/packed",
+  "#c:ices/blue",
+  "#c:ices/dry"
+ ]
+}

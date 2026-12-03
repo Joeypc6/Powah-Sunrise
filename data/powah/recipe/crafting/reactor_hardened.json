@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ulu",
+  "lcl",
+  "ulu"
+ ],
+ "key": {
+  "u": "powah:uraninite",
+  "l": "powah:capacitor_hardened",
+  "c": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:reactor_hardened",
+  "count": 4
+ },
+ "category": "misc"
+}

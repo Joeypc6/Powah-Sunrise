@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oko",
+  "iri",
+  "oco"
+ ],
+ "key": {
+  "r": "minecraft:redstone_block",
+  "c": "powah:battery_spirited",
+  "i": "powah:capacitor_nitro",
+  "o": "powah:dielectric_paste",
+  "k": "powah:crystal_nitro"
+ },
+ "result": {
+  "id": "powah:battery_nitro"
+ },
+ "category": "misc"
+}

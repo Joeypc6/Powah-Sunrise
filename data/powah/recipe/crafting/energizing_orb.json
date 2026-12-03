@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ggg",
+  "gcg",
+  "rrr"
+ ],
+ "key": {
+  "r": "powah:dielectric_rod_horizontal",
+  "g": "#c:glass_blocks",
+  "c": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energizing_orb"
+ },
+ "category": "misc"
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ici",
+  "cdc",
+  "ici"
+ ],
+ "key": {
+  "c": "powah:capacitor_basic_tiny",
+  "i": "minecraft:iron_ingot",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energy_cell_starter"
+ },
+ "category": "misc"
+}

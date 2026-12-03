@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "pip",
+  "pip",
+  "pip"
+ ],
+ "key": {
+  "p": "powah:dielectric_paste",
+  "i": "minecraft:iron_bars"
+ },
+ "result": {
+  "id": "powah:dielectric_rod",
+  "count": 8
+ },
+ "category": "misc"
+}

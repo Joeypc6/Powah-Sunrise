@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "igi",
+  "cdc",
+  "ptp"
+ ],
+ "key": {
+  "c": "powah:capacitor_hardened",
+  "i": "powah:dielectric_paste",
+  "g": "powah:steel_energized",
+  "p": "powah:thermoelectric_plate",
+  "d": "powah:dielectric_casing",
+  "t": "powah:thermo_generator_basic"
+ },
+ "result": {
+  "id": "powah:thermo_generator_hardened"
+ },
+ "category": "misc"
+}

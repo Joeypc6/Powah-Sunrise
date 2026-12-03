@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ggg",
+  "cdc",
+  "gfg"
+ ],
+ "key": {
+  "c": "powah:capacitor_basic_tiny",
+  "g": "powah:dielectric_paste",
+  "f": "minecraft:furnace",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:furnator_starter"
+ },
+ "category": "misc"
+}

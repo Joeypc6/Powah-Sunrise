@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ddd",
+  "kck",
+  "ddd"
+ ],
+ "key": {
+  "d": "powah:dielectric_rod_horizontal",
+  "c": "powah:capacitor_blazing",
+  "k": "powah:crystal_blazing"
+ },
+ "result": {
+  "id": "powah:energy_cable_blazing",
+  "count": 12
+ },
+ "category": "misc"
+}

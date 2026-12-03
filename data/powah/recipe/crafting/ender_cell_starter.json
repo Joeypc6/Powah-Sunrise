@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oio",
+  "ici",
+  "oio"
+ ],
+ "key": {
+  "c": "powah:ender_core",
+  "i": "minecraft:iron_nugget",
+  "o": "minecraft:obsidian"
+ },
+ "result": {
+  "id": "powah:ender_cell_starter",
+  "count": 2
+ },
+ "category": "misc"
+}

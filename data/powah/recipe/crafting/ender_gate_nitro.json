@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oio",
+  "ici",
+  "oio"
+ ],
+ "key": {
+  "c": "powah:ender_core",
+  "i": "powah:energy_cable_nitro",
+  "o": "minecraft:obsidian"
+ },
+ "result": {
+  "id": "powah:ender_gate_nitro",
+  "count": 4
+ },
+ "category": "misc"
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "cdc",
+  "eee"
+ ],
+ "key": {
+  "c": "powah:capacitor_nitro",
+  "e": "powah:crystal_nitro",
+  "p": "powah:solar_panel_spirited",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:solar_panel_nitro"
+ },
+ "category": "misc"
+}

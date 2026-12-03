@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ddd",
+  "ici",
+  "ddd"
+ ],
+ "key": {
+  "d": "powah:dielectric_rod_horizontal",
+  "c": "powah:capacitor_basic",
+  "i": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "powah:energy_cable_basic",
+  "count": 12
+ },
+ "category": "misc"
+}

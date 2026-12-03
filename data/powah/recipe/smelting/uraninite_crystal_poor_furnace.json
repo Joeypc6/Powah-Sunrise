@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": "powah:uraninite_raw_poor",
+ "result": {
+  "id": "powah:uraninite"
+ },
+ "experience": 0.35,
+ "cookingtime": 150
+}

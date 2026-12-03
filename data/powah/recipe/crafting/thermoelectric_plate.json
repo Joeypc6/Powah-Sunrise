@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "brb",
+  "rtr",
+  "brb"
+ ],
+ "key": {
+  "b": "minecraft:blaze_powder",
+  "r": "minecraft:redstone",
+  "t": "powah:capacitor_basic_tiny"
+ },
+ "result": {
+  "id": "powah:thermoelectric_plate"
+ },
+ "category": "misc"
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "bgb",
+  "cdc",
+  "bgb"
+ ],
+ "key": {
+  "c": "powah:energy_cell_hardened",
+  "g": "powah:capacitor_blazing",
+  "b": "powah:crystal_blazing",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:energy_cell_blazing"
+ },
+ "category": "misc"
+}

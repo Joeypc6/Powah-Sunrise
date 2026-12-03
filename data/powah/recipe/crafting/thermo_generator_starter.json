@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "iii",
+  "cdc",
+  "ppp"
+ ],
+ "key": {
+  "c": "powah:capacitor_basic_tiny",
+  "i": "powah:dielectric_paste",
+  "p": "powah:thermoelectric_plate",
+  "d": "powah:dielectric_casing"
+ },
+ "result": {
+  "id": "powah:thermo_generator_starter"
+ },
+ "category": "misc"
+}

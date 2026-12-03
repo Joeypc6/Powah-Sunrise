@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ddd",
+  "kck",
+  "ddd"
+ ],
+ "key": {
+  "d": "powah:dielectric_rod_horizontal",
+  "c": "powah:capacitor_spirited",
+  "k": "powah:crystal_spirited"
+ },
+ "result": {
+  "id": "powah:energy_cable_spirited",
+  "count": 12
+ },
+ "category": "misc"
+}

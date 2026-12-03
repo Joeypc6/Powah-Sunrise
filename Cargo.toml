@@ -1,0 +1,9 @@
+[package]
+name = "mod-powah"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# cargo sunrise-mod fetches the pinned SDK into .sunrise/sdk/.
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
+jei = { path = ".sunrise/sdk/api/builtin/jei", optional = true }

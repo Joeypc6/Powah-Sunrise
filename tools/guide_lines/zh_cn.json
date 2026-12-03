@@ -1,0 +1,16 @@
+{
+ "You can add capacity to a selected channel by shift-clicking an Energy Cell or Battery to the Ender Cell GUI.": "按住 Shift 将能量单元或电池点入末影单元界面，即可为所选频道增加容量。",
+ "Powah": "Powah",
+ "Generate, store and move Forge Energy (FE).": "生产、储存和传输 Forge 能量（FE）。",
+ "[With AE2](with_ae2.md)": "[与 AE2](with_ae2.md)",
+ "[With Hostile Neural Networks](with_hostilenetworks.md)": "[与 Hostile Neural Networks](with_hostilenetworks.md)",
+ "[With Iron Furnaces](with_ironfurnaces.md)": "[与 Iron Furnaces](with_ironfurnaces.md)",
+ "With AE2": "与 AE2",
+ "Cables and cells feed an AE2 **Energy Acceptor**, which turns FE into the network's AE.": "线缆和单元可为 AE2 的**Energy Acceptor**供能，它会把 FE 转换为网络的 AE。",
+ "With Hostile Neural Networks": "与 Hostile Neural Networks",
+ "A cell or cable on a **Simulation Chamber** or **Loot Fabricator** powers it.": "放在**Simulation Chamber**或**Loot Fabricator**旁的单元或线缆会为其供能。",
+ "With Iron Furnaces": "与 Iron Furnaces",
+ "A furnace with a **Factory** augment runs on power: a cell beside it fills it.": "装有**Factory**升级的熔炉以能量运行：旁边的单元会为其充能。",
+ "Items": "物品",
+ "[Items](items.md)": "[物品](items.md)"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "powah:energizing",
+ "title": "gui.powah.jei.category.energizing",
+ "icon": "powah:energizing_orb",
+ "catalysts": [
+  "powah:energizing_orb",
+  "powah:energizing_rod_starter",
+  "powah:energizing_rod_basic",
+  "powah:energizing_rod_hardened",
+  "powah:energizing_rod_blazing",
+  "powah:energizing_rod_niotic",
+  "powah:energizing_rod_spirited",
+  "powah:energizing_rod_nitro"
+ ],
+ "recipe_type": "powah:energizing",
+ "size": [
+  160,
+  38
+ ],
+ "shapeless": true,
+ "background": {
+  "sprite": "powah:gui/jei/energizing",
+  "uv": [
+   0,
+   0,
+   160,
+   38
+  ]
+ },
+ "slots": [
+  {
+   "x": 4,
+   "y": 4,
+   "role": "input",
+   "path": "ingredients",
+   "columns": 6,
+   "step": 20,
+   "max": 6
+  },
+  {
+   "x": 137,
+   "y": 4,
+   "role": "output",
+   "path": "result"
+  }
+ ],
+ "texts": [
+  {
+   "x": 2,
+   "y": 28,
+   "text": "info.lollipop.fe",
+   "args": [
+    "energy"
+   ],
+   "color": 4282664004
+  }
+ ]
+}

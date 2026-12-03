@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "oko",
+  "iri",
+  "oco"
+ ],
+ "key": {
+  "r": "minecraft:redstone_block",
+  "c": "powah:battery_starter",
+  "i": "powah:capacitor_basic_large",
+  "o": "powah:dielectric_paste",
+  "k": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "powah:battery_basic"
+ },
+ "category": "misc"
+}

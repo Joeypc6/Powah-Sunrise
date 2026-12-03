@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "powah:uraninite_raw_poor",
+  "powah:uraninite_raw_poor",
+  "powah:uraninite_raw_poor",
+  "powah:uraninite_raw_poor"
+ ],
+ "result": {
+  "id": "powah:uraninite_raw_dense"
+ },
+ "category": "misc"
+}

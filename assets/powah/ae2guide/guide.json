@@ -1,0 +1,18 @@
+{
+ "title": "powah.guide.title",
+ "start": "powah.md",
+ "recipe_types": [
+  "powah:energizing"
+ ],
+ "recipe_layouts": {
+  "powah:energizing": {
+   "machine": "powah:energizing_orb",
+   "inputs": [
+    "ingredients"
+   ],
+   "outputs": [
+    "result"
+   ]
+  }
+ }
+}

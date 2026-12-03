@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "pbp",
+  "bcb",
+  "pbp"
+ ],
+ "key": {
+  "p": "powah:dielectric_paste",
+  "c": "powah:capacitor_basic_large",
+  "b": "powah:crystal_niotic"
+ },
+ "result": {
+  "id": "powah:capacitor_niotic"
+ },
+ "category": "misc"
+}
