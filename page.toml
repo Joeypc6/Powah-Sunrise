@@ -1,0 +1,37 @@
+summary = "Early Access: generate, store and move energy: generators, cells, cables, ender networks, energizing and a reactor."
+description = """
+**Early Access.** Everything listed below is ported; PARITY.md in the repository shows which parts are confirmed in game. The known gaps each wait on a Sunrise API (listed under "Differences from the original").
+
+Generate, store and move energy: generators, cells, cables, ender networks, energizing and a reactor.
+
+A port of [Powah](https://github.com/owmii/Powah) 2.3.16 by owmii (with the parts of owmii's Lollipop it is built on) to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the original jar; the textures, models, recipes and language files are the original mod's. LGPL-3.0: see `LICENSE` and `NOTICE`.
+
+What it does:
+
+- Generators in seven tiers: the Furnator burns fuel, the Magmator lava and other hot fluids, the Thermo Generator sits on heat sources, the Solar Panel uses the sun, and the multiblock Reactor burns uraninite.
+- Energy Cells store it, cables move it (holding none themselves, as in the original), and Ender Cells and Gates share each player's twelve channels across the world and its dimensions.
+- The Energizing Orb and Rods turn energy and items into energized materials.
+- The Energy Hopper charges items in containers, the Discharger empties them, and the Player Transmitter charges the inventory of the player on its binding card, in any dimension with the dimensional card.
+- Uraninite ores and dry ice in world generation, configurable in `general_common.toml`; every block's capacity and rates in `config/powah/energy/`.
+- Energy is the game's own energy capability, so Powah's blocks and items work with other Sunrise energy mods.
+- Optional: JEI shows energizing, fluids, coolants and heat sources, and with the `guideme` library W over any Powah item opens its guide (in six languages).
+
+Differences from the original:
+
+- Batteries can't go in curio slots, and the Player Transmitter can't charge items there yet: Sunrise has no Curios (sunrise#1033).
+- The charged snowball's lightning doesn't credit its thrower (sunrise#6261).
+
+Performance (Early Access): on a 167-block test base (8 creative cells, 128 cables, 16 cells, 16 generators) Powah costs about 0.63 ms per server tick while idle and 1.37 ms while energy moves. Most of it was in the game's energy transfer calls (sunrise#7308), which Sunrise has since made cheaper; Powah hasn't been measured again on this build yet.
+"""
+authors = ["Sunrise port: Joeypc6", "owmii"]
+homepage = "https://github.com/Joeypc6/Powah-Sunrise"
+issues = "https://github.com/Joeypc6/Powah-Sunrise/issues"
+categories = ["technology"]
+
+[[screenshots]]
+path = "docs/images/capture-1.png"
+caption = "Powah's generators, cells and other blocks in the creative inventory."
+
+[[screenshots]]
+path = "docs/images/capture-2.png"
+caption = "The guide's Reactor page: press W over any Powah item, or use the Powah Book."

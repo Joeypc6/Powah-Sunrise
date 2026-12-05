@@ -726,11 +726,14 @@ impl BlockPart for Powah {
                 opposite(looking)
             }
             // EnergyHopperBlock (Facing.ALL, isValidPosition): the nearest looking direction with an inventory
-            // there; none, and it isn't placed (on both sides, so the client keeps the item too). `entity_place`
-            // then skips an inventory that holds energy (Energy.isPresent), which the level can't be asked here.
+            // there that doesn't hold energy itself (Energy.isPresent, sunrise#6260); none, and it isn't placed (on
+            // both sides, so the client keeps the item too).
             "energy_hopper" => {
                 let pos = [c.pos.x, c.pos.y, c.pos.z];
-                let valid = |d: usize| level.has_item_capability(step(pos, d), Some(DIRS[opposite(d)])) == Some(true);
+                let valid = |d: usize| {
+                    let (at, side) = (step(pos, d), Some(DIRS[opposite(d)]));
+                    level.has_item_capability(at, side) == Some(true) && level.has_energy_capability(at, side) != Some(true)
+                };
                 match looking_order(yaw, pitch).into_iter().find(|d| valid(*d)) {
                     Some(d) => d,
                     None => return Some(None),

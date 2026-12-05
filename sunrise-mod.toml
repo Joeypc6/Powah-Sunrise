@@ -1,6 +1,6 @@
 id = "powah"
 name = "Powah"
-version = "2.3.17"
+version = "2.3.17-alpha.1"
 description = "Generate, store and move energy: generators, cells, cables, ender networks, energizing and the reactor. A port of Powah (owmii, LGPL-3.0) and the parts of Lollipop it uses to Sunrise's mod API."
 authors = ["Sunrise port: Joeypc6", "owmii"]
 api = "0.2"
