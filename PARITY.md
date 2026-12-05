@@ -28,7 +28,7 @@ Evidence used:
 | 13 | Ender Gate | Untested | Placed and menu opened only |
 | 14 | Ender network saved with the world | Untested | Not checked across a restart |
 | 15 | Energy Hopper: charges items in the inventory it faces | Untested | Not run with items |
-| 16 | Energy Hopper: facing when placed next to a block holding energy | Engine-blocked | Turns one tick late; [sunrise#6260](https://github.com/sunrise-org/sunrise/issues/6260) |
+| 16 | Energy Hopper: skips an inventory that holds energy when choosing its facing | Untested | Wired to `has_energy_capability` ([sunrise#6260](https://github.com/sunrise-org/sunrise/issues/6260), in Dev 814d486); compiles, not yet seen in game |
 | 17 | Energy Discharger | Untested | Placed and menu opened only |
 | 18 | Player Transmitter: charges the bound player's inventory and armour | Untested | Not run with a bound card |
 | 19 | Player Transmitter: charges curio slots | Engine-blocked | No Curios on Sunrise; [sunrise#1033](https://github.com/sunrise-org/sunrise/issues/1033) |
@@ -59,6 +59,5 @@ Evidence used:
 
 ## Known issues (rows not Same and not Untested)
 
-- Energy Hopper next to a block that holds energy turns away one tick late (sunrise#6260).
 - No curio slots: batteries can't go there, and the Player Transmitter doesn't charge them (sunrise#1033).
 - The charged snowball's lightning credits nobody (sunrise#6261).
